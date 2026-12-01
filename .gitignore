@@ -1,4 +1,5 @@
 engine.py
 test_engine.py
+arena.py
 __pycache__/
 *.tar.gz
