@@ -1,5 +1,6 @@
 engine.py
 test_engine.py
 arena.py
+texel_tune.py
 __pycache__/
 *.tar.gz
